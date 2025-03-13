@@ -1,6 +1,4 @@
 # Welcome to the wiki of Anki Integration !
-## Table of contents // Quick travel
-
 ## What is Anki Integration ?
 Anki Integration is an Obsidian Plugin that allows you to synchronize and use Anki in Obsidian. Its main goal is to offer an Anki-Friendly workflow for users.
 
