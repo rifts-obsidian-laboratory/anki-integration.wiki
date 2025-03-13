@@ -18,7 +18,7 @@ This is where Anki Integration steps in your vault to save the day ! It reduces 
 
 ## How to install & use Anki Integration ?
 ### Using a downloaded release
-- Go to the `Releases` tab of the GitHub Repository ;
+- Head to the `Releases` section of the GitHub Repository ;
 - Choose a version of Anki Integration and download its `.zip` archive ;
 - Open Obsidian ;
 - Go to `Options > Community Plugins` ;
