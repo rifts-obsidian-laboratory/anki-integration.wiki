@@ -21,7 +21,7 @@ This is where Anki Integration steps in your vault to save the day ! It reduces 
 - Open Obsidian ;
 - Go to `Options > Community Plugins` ;
 - Click the folder icon on the right of the `Installed plugins` section ;
-- Extract the `.zip` archive in the folder that Obsidian opened in your file explorer ;
+- Extract the `.zip` archive into the folder that Obsidian opened in your file explorer ;
 - Go back to Obsidian and click the `Reload plugins` icon on the left of the folder icon ;
 - Search for Anki Integration in the list of your installed plugins and enable it.
 
