@@ -1,6 +1,6 @@
 This page is a quick guide on how to create a new deck from Obsidian to Anki.
 
-# Creating a deck
+___
 
 > [!IMPORTANT] 
 > Make sure Anki is running !
