@@ -11,7 +11,7 @@ To create a deck, you can open the command palette (CTRL + P by default) and sea
 
 It will open a modal that looks like this :
 
-![image](https://github.com/user-attachments/assets/afee0f7d-df5d-48f4-b9a7-4362654fcbfc)
+![image](https://github.com/user-attachments/assets/635dadf3-062f-48e4-87b8-cc81437f33fe)
 
 Simply fill in the input field with the name of your deck, and click on the "Create a new deck" button. Switch to Anki, and see that your deck has been added to Anki successfully.
 
