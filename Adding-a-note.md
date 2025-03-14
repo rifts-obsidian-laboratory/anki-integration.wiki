@@ -11,11 +11,11 @@ To add a note, you can open the command palette (CTRL + P by default) and search
 
 It will open a modal that looks like this :
 
-![image](https://github.com/user-attachments/assets/b405880e-c800-4125-8b54-71bc804d4572)
+![image](https://github.com/user-attachments/assets/a73347c0-aa84-4ebc-8b20-dc02d875f333)
 
 Simply select the deck you want to create your note in, along with the model you want to use to create your note.
 
 Selecting a model will generate all the input fields related to the chosen model. It should look like the image below.
 From there, fill in each input with its corresponding value and click on the "Create note" button, congratulations, you added a note to Anki and all the flashcards that are related to it have been created.
 
-![image](https://github.com/user-attachments/assets/6b89f05f-5fc6-4872-9c05-9e9c141db1c7)
+![image](https://github.com/user-attachments/assets/44f8dacb-0f5d-4386-a3cc-f428121d5ebc)
