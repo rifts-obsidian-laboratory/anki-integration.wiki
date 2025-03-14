@@ -7,7 +7,7 @@ This page is a quick guide to how to install Anki Integration and AnkiConnect, i
 - Open Obsidian ;
 - Go to `Options > Community Plugins` ;
 - Click the folder icon on the right of the `Installed plugins` section ;
-- Extract the `.zip` archive in the folder that Obsidian opened in your file explorer ;
+- Extract the `.zip` archive into the folder that Obsidian opened in your file explorer ;
 - Go back to Obsidian and click the `Reload plugins` icon on the left of the folder icon ;
 - Search for Anki Integration in the list of your installed plugins and enable it.
 
@@ -19,14 +19,14 @@ This page is a quick guide to how to install Anki Integration and AnkiConnect, i
 - Finally, click on the `Install` button. If the plugin is not enabled by default, click the `Enable` button.
 
 ## How to install AnkiConnect ?
-Anki Integration use AnkiConnect to convert sent data into clear instructions for Anki. Here is a quick installation guide for AnkiConnect.
+Anki Integration uses AnkiConnect to convert data into clear instructions for Anki. Here's a quick installation guide for AnkiConnect.
 - Open Anki ;
-- Go to `Tools > Add-Ons`, in the toolbar at the top of Anki ;
+- In the top toolbar, go to `Tools > Add-Ons` ;
 - Click on the `Get Add-ons...` button ;
-- Enter the code of the AnkiConnect add-on : `2055492159` ;
+- Enter the AnkiConnect add-on code : `2055492159` ;
 - Restart Anki.
 
-If you're meeting any issues with AnkiConnect, please [check the documentation](https://git.sr.ht/~foosoft/anki-connect) of the add-on.
+If you encounter any issues with AnkiConnect, please [check the add-on's documentation](https://git.sr.ht/~foosoft/anki-connect).
 
 ## How to synchronize Anki to Obsidian ?
 
