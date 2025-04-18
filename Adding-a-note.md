@@ -23,7 +23,7 @@ From there, fill in each input with its corresponding value and click on the "Cr
 
 Anki Integration got you covered and introduced in v1.1.0 a feature that parses metadata and fill-in fields for you. This section is a detailed note about how the parsing is done.
 
-When you create a note in Obsidian, you can add a Yaml frontmatter at the very top of it declared by "`---`" and closed by "`---`". When triggering the "Add a new note from metadata" command, Anki Integration will parse this frontmatter and use it to pre-select and pre-fill as many drop-down and input fields as possible.
+When you create a note in Obsidian, you can add a Yaml frontmatter at the very top of it declared by "`---`" and closed by "`---`". When triggering the "Add a new note from metadata" command, Anki Integration will parse this frontmatter and use it to pre-select and pre-fill as many drop-downs and input fields as possible.
 
 There are three different metadata you should consider implementing to use this feature efficiently.
 
