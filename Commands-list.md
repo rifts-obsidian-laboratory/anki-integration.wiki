@@ -8,3 +8,11 @@ It supports nested decks by using `::` between the parent deck and the child dec
 
 # Add a new note
 Opens a modal in which you can select a deck for your note's flashcards, choose the model your note will use and fill in the fields with the data you want to inject into your note and its flashcards.
+
+# Add a new note from metadata
+Opens a modal in which you can select a deck for your note's flashcards, choose the model your note will use and fill in the fields with the data you want to inject into your note and its flashcards.
+
+When triggering this command, Obsidian will parse the YAML frontmatter / metadata of the currently active file and perform these three actions :
+- Pre-select a deck if a "deck" metadata exists.
+- Pre-select a model if a "model" metadata exists.
+- Pre-fill an input if a metadata exists and has the same name as the input (field of your anki model).
