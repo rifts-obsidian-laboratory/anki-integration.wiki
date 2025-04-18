@@ -23,10 +23,10 @@ From there, fill in each input with its corresponding value and click on the "Cr
 
 Anki Integration got you covered and introduced in v1.1.0 a feature that parses metadata and fill-in fields for you. This section is a detailed note about how the parsing is done.
 
-When you create a note in Obsidian, you can add a Yaml frontmatter at the very top of it declared by "`---`" and closed by "`---`". When triggering the "Add a new note from metadata" command, Anki Integration will parse this frontmatter and use it to pre-select and pre-fill as many dropdowns and input fields as possible.
+When you create a note in Obsidian, you can add a Yaml frontmatter at the very top of it declared by "`---`" and closed by "`---`". When triggering the "Add a new note from metadata" command, Anki Integration will parse this frontmatter and use it to pre-select and pre-fill as many drop-down and input fields as possible.
 
 There are three different metadata you should consider implementing to use this feature efficiently.
 
 - A `deck` metadata will be parsed to pre-select the deck in which the note will be added to and the flashcard generated.  It takes a string and works in a case sensitive way ("Pizza" is different from "pizza"). 
 - A `model` metadata will be parsed to pre-select the model your note will follow to generate your flashcard. It takes a string and works in a case sensitive way ("Void" is different from "void").
-- The last type of metadata is... Flexible. It concerns the fields of your model itself. Each metadata you want the value to fulfill an input field of the pop-up form **HAS** to be named in the exact lowercase equivalent to the field of your model (In Anki, my field is called "French translation", in Obsidian, my metadata will be name "french translation"). It handles special character (`|` works, for example).
+- The last type of metadata is... Flexible. It concerns the fields of your model itself. Each metadata you want the value to fulfill an input field of the pop-up form **HAS** to be named in the exact lowercase equivalent to the field of your model (In Anki, my field is called "French translation", therefore, in Obsidian, my metadata will be named "french translation"). It handles special character (`|` works, for example).
