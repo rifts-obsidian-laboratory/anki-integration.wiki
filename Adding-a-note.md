@@ -1,7 +1,7 @@
 This page is a quick guide on how to add a new note from Obsidian to Anki.
 
 ___
-
+# Introduction
 > [!IMPORTANT] 
 > Make sure Anki is running !
 >
@@ -19,3 +19,14 @@ Selecting a model will generate all the input fields related to the chosen model
 From there, fill in each input with its corresponding value and click on the "Create note" button, congratulations, you added a note to Anki and all the flashcards that are related to it have been created.
 
 ![image](https://github.com/user-attachments/assets/44f8dacb-0f5d-4386-a3cc-f428121d5ebc)
+# Detailed behavior of metadata parsing
+
+Anki Integration got you covered and introduced in v1.1.0 a feature that parses metadata and fill-in fields for you. This section is a detailed note about how the parsing is done.
+
+When you create a note in Obsidian, you can add a Yaml frontmatter at the very top of it declared by "`---`" and closed by "`---`". When triggering the "Add a new note from metadata" command, Anki Integration will parse this frontmatter and use it to pre-select and pre-fill as many dropdowns and input fields as possible.
+
+There are three different metadata you should consider implementing to use this feature efficiently.
+
+- A `deck` metadata will be parsed to pre-select the deck in which the note will be added to and the flashcard generated.  It takes a string and works in a case sensitive way ("Pizza" is different from "pizza"). 
+- A `model` metadata will be parsed to pre-select the model your note will follow to generate your flashcard. It takes a string and works in a case sensitive way ("Void" is different from "void").
+- The last type of metadata is... Flexible. It concerns the fields of your model itself. Each metadata you want the value to fulfill an input field of the pop-up form **HAS** to be named in the exact lowercase equivalent to the field of your model (In Anki, my field is called "French translation", in Obsidian, my metadata will be name "french translation"). It handles special character (`|` works, for example).
