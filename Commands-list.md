@@ -23,4 +23,4 @@ Opens a modal in which you can select a deck for your note's flashcards, choose 
 When triggering this command, Obsidian will parse the content of the first `AnkiIntegration` codeblock  of the currently active file and perform these three actions :
 - Pre-select a deck if a "deck" tag exists.
 - Pre-select a model if a "model" tag exists.
-- Pre-fill an input if a tag exists and has the same name aas the input (field of your Anki model).
+- Pre-fill an input if a tag exists and has the same name as the input (field of your Anki model).
