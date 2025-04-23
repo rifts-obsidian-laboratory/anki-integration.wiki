@@ -1,0 +1,2 @@
+# Enable invisible codeblock
+A toggle button allowing you to hide or not code block using `AnkiIntegration` as its language. Used on Markdown rendering, it prevents the code block to be rendered when triggering Markdown rendering (basic edit mode and preview mode).
